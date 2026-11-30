@@ -1,0 +1,25 @@
+export const project = {
+  name: "MicroSaaSHQ",
+  tagline: "Research and validate Micro SaaS opportunities with evidence.",
+  description: "An independent SaaS research MVP for idea libraries, keyword clustering, competitor notes, validation scoring, and market-research workspaces. Search-volume and CPC figures require a licensed data provider.",
+  entity: "SaaS idea",
+  plural: "SaaS ideas",
+  statuses: ["captured", "researching", "validated", "building", "rejected"],
+  defaultStatus: "captured",
+  actions: [
+    { key: "research", label: "Start research", status: "researching" },
+    { key: "validate", label: "Mark validated", status: "validated" },
+    { key: "build", label: "Start building", status: "building" },
+    { key: "reject", label: "Reject idea", status: "rejected" },
+  ],
+  fields: [
+    { key: "niche", label: "Niche", type: "text" },
+    { key: "problem", label: "Problem statement", type: "text" },
+    { key: "targetAudience", label: "Target audience", type: "text" },
+    { key: "keyword", label: "Primary keyword", type: "text" },
+    { key: "competition", label: "Competition notes", type: "text" },
+    { key: "willingnessToPay", label: "Willingness to pay", type: "text" },
+  ],
+  children: ["Keywords", "Competitors", "Validation interviews", "Experiments", "Evidence sources"],
+  delegate: "idea",
+} as const;
